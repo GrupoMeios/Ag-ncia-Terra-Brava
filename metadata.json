@@ -1,0 +1,8 @@
+{
+  "name": "Terra Brava",
+  "description": "Agência de expedições e viagens de aventura especializada em destinos exóticos, travessias remotas e curadoria de rotas fora do circuito convencional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
